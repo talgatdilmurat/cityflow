@@ -1,0 +1,13 @@
+{
+  "name": "cityflow",
+  "version": "1.0.0",
+  "description": "Municipal asset management and work order system",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node backend/index.js",
+    "client": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
