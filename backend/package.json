@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "CityFlow Express API server",
   "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.30.0",
     "cors": "^2.8.5",
